@@ -46,15 +46,23 @@ basalt\
 It looks upward from its own folder for the first folder that holds `basalt-v*` releases. Placed inside a release
 folder instead, it controls that release.
 
+## Install
+
+Download `BasaltTray-vX.Y.Z-win-x64.zip` from [Releases](https://github.com/jjtroberts/basalt-tray/releases) and
+unzip it into the folder that holds your Basalt releases. This gives `basalt\BasaltTray\BasaltTray.exe` next to
+`basalt\basalt-v0.7.1-windows-x64\`.
+
 ## Build
 
+To build it yourself instead:
+
 ```powershell
-git clone <this repository> tray-cs
+git clone https://github.com/jjtroberts/basalt-tray.git tray-cs
 cd tray-cs
 dotnet publish -c Release -o publish
 ```
 
-This makes `publish\BasaltTray.exe`, a single file of about 130 KB.
+This makes `publish\BasaltTray.exe`, a single file of about 150 KB.
 
 ## Set up
 

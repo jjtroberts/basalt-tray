@@ -8,6 +8,10 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>BasaltTray</AssemblyName>
     <RootNamespace>BasaltTray</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>Basalt Tray</Product>
+    <AssemblyTitle>Basalt Tray</AssemblyTitle>
+    <Description>Windows system tray app for the Basalt local LLM server (unofficial).</Description>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <InvariantGlobalization>true</InvariantGlobalization>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
