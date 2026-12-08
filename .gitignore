@@ -1,0 +1,13 @@
+# build output (obj\ holds absolute paths of the machine that built it)
+bin/
+obj/
+publish/
+
+# this machine's settings (copy BasaltTray.example.json) and the tray's log
+BasaltTray.json
+*.log
+
+# editors
+.vs/
+.vscode/
+*.user

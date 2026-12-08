@@ -1,0 +1,18 @@
+{
+  // Copy this file to BasaltTray.json and adjust it. Every setting is optional; without the file the tray uses the
+  // newest basalt-vX.Y.Z-windows-x64 folder it finds above its exe.
+
+  // The release folder the tray controls, relative to this file. The tray's "Basalt folder" menu rewrites this line.
+  // "root": "../basalt-v0.7.1-windows-x64",
+
+  // The config passed to `basalt serve --config`, relative to the release folder.
+  "config": "basalt_config.json",
+
+  // A folder with the CUDA 13 runtime DLLs (cudart64_13.dll, cublas64_13.dll), put first on basalt's PATH.
+  // Leave it empty when they are already on PATH.
+  "cudaBin": "",
+
+  "stopTimeoutSeconds": 60,
+  "startTimeoutSeconds": 300,
+  "pollSeconds": 2
+}
